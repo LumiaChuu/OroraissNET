@@ -18,6 +18,66 @@
   --nav-height: 72px;
 }
 
+html.dark {
+  --bg: #0f1117;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --card: #1a1c24;
+  --border: #2d303a;
+  --primary: #8b5cf6;
+  --primary-hover: #7c3aed;
+  --accent: #22d3ee;
+  --success: #34d399;
+  --danger: #f87171;
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+}
+
+html.dark .card,
+html.dark .tool-card,
+html.dark .summary-card,
+html.dark footer {
+  background: var(--card);
+  border-color: var(--border);
+}
+
+html.dark .tool-body {
+  background: #16181f;
+  border-color: var(--border);
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background: #16181f;
+  border-color: var(--border);
+  color: var(--fg);
+}
+
+html.dark .result-box {
+  background: #16181f;
+  border-color: var(--border);
+  color: var(--fg);
+}
+
+html.dark .hero {
+  background: var(--bg);
+}
+
+html.dark .nav-links a:hover {
+  color: var(--primary);
+}
+
+html.dark .section-header p,
+html.dark .card p,
+html.dark .summary-content p,
+html.dark .summary-content li {
+  color: #cbd5e1;
+}
+
+html.dark .summary-meta span {
+  color: #9ca3af;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;

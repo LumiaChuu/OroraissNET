@@ -259,4 +259,125 @@ export const books = [
       <p>Kekayaan dimulai dari dalam pikiran. Tentukan apa yang Anda inginkan, percaya bahwa Anda bisa mendapatkannya, dan bertindak dengan tekad yang tidak goyah.</p>
     `,
   },
+  {
+    slug: 'the-power-of-habit',
+    title: 'The Power of Habit',
+    author: 'Charles Duhigg',
+    category: 'Pengembangan Diri / Psikologi',
+    readTime: '5 menit baca',
+    excerpt: 'Ilmu di balik kebiasaan dan cara mengubahnya untuk kehidupan yang lebih baik.',
+    cover: '🔄',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Charles Duhigg menjelaskan siklus kebiasaan (cue, routine, reward) dan bagaimana memahami siklus ini dapat membantu seseorang mengubah kebiasaan buruk menjadi baik.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Siklus Kebiasaan.</strong> Setiap kebiasaan terdiri dari pemicu (cue), rutinitas, dan imbalan (reward).</li>
+        <li><strong>Ubah rutinitas, jaga pemicu dan imbalan.</strong> Cara terbaik mengubah kebiasaan adalah mempertahankan pemicu dan imbalan yang sama, tetapi mengganti rutinitasnya.</li>
+        <li><strong>Kebiasaan kunci (Keystone Habits).</strong> Beberapa kebiasaan, seperti berolahraga, dapat memicu perubahan positif di bidang lain kehidupan.</li>
+        <li><strong>Kepercayaan adalah kunci perubahan.</strong> Untuk mengubah kebiasaan secara permanen, seseorang perlu percaya bahwa perubahan memungkinkan.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Kebiasaan bukanlah nasib. Dengan memahami bagaimana kebiasaan bekerja, seseorang dapat mengubahnya dan mengubah hidupnya.</p>
+    `,
+  },
+  {
+    slug: 'mindset',
+    title: 'Mindset',
+    author: 'Carol S. Dweck',
+    category: 'Psikologi / Pengembangan Diri',
+    readTime: '5 menit baca',
+    excerpt: 'Perbedaan antara mindset tetap (fixed mindset) dan mindset pertumbuhan (growth mindset).',
+    cover: '🧠',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Carol Dweck membedakan dua jenis mindset: fixed mindset (percaya kemampuan adalah bawaan) dan growth mindset (percaya kemampuan dapat dikembangkan dengan usaha).</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Fixed Mindset.</strong> Hindari tantangan, takut gagal, dan merasa terancam oleh kesuksesan orang lain.</li>
+        <li><strong>Growth Mindset.</strong> Terima tantangan, terus belajar dari kegagalan, dan terinspirasi oleh kesuksesan orang lain.</li>
+        <li><strong>Puji usaha, bukan bakat.</strong> Memberikan pujian atas usaha dan strategi, bukan pada kecerdasan bawaan, membantu tumbuh growth mindset.</li>
+        <li><strong>Kata "belum".</strong> Sebaiknya bilang "saya belum bisa" daripada "saya tidak bisa".</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Percaya bahwa kemampuan dapat dikembangkan adalah langkah pertama menuju pencapaian yang lebih besar.</p>
+    `,
+  },
+  {
+    slug: 'start-with-why',
+    title: 'Start With Why',
+    author: 'Simon Sinek',
+    category: 'Kepemimpinan / Bisnis',
+    readTime: '5 menit baca',
+    excerpt: 'Pemimpin hebat memulai dari mengapa (why), bukan apa (what) atau bagaimana (how).',
+    cover: '🎯',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Simon Sinek memperkenalkan Golden Circle: Why (mengapa), How (bagaimana), dan What (apa). Organisasi dan pemimpin yang paling sukses memulai dari Why mereka.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Mulai dari Why.</strong> Orang tidak membeli apa yang kamu lakukan, mereka membeli mengapa kamu melakukannya.</li>
+        <li><strong>Ketuk limbic brain.</strong> Why berbicara pada bagian otak yang mengontrol perasaan dan keputusan, bukan logika.</li>
+        <li><strong>Konsistensi antara Why, How, dan What.</strong> Semua tindakan harus selaras dengan tujuan inti.</li>
+        <li><strong>Pemimpin adalah tempat berlindung.</strong> Pimpinan yang baik memberikan rasa aman agar tim bisa berinovasi.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Temukan mengapa kamu melakukan apa yang kamu lakukan, dan sisa tudo akan teratur di baliknya.</p>
+    `,
+  },
+  {
+    slug: 'the-richest-man-in-babylon',
+    title: 'The Richest Man in Babylon',
+    author: 'George S. Clason',
+    category: 'Keuangan / Klasik',
+    readTime: '4 menit baca',
+    excerpt: 'Ajaran keuangan kuno melalui dongeng Babylon tentang cara mengelola uang dan menjadi kaya.',
+    cover: '🏛️',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Melalui cerita-kcerita di Babylon kuno, Clason menyampaikan prinsip-prinsip keuangan sederhana yang masih relevan hingga sekarang.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Bayar diri sendiri terlebih dahulu.</strong> Simpan setidaknya 10% dari semua pendapatan sebelum membiayai kebutuhan lain.</li>
+        <li><strong>Kontrol pengeluaran.</strong> Bedakan antara kebutuhan dan keinginan.</li>
+        <li><strong>Buat uang bekerja untukmu.</strong> Investasikan tabungan agar menghasilkan lebih banyak uang.</li>
+        <li><strong>Lindungi harta dari kerugian.</strong> Hindari investasi yang tidak Anda pahami.</li>
+        <li><strong>Tingkatkan kemampuan menghasilkan.</strong> Keterampilan yang lebih baik menghasilkan pendapatan lebih besar.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Kekayaan tidak tentang seberapa banyak Anda menerima, tetapi tentang seberapa banyak yang Anda simpan dan berkembang.</p>
+    `,
+  },
+  {
+    slug: 'meditations',
+    title: 'Meditations',
+    author: 'Marcus Aurelius',
+    category: 'Filsafat / Stoicisme',
+    readTime: '5 menit baca',
+    excerpt: 'Catatan pribadi kaisar Romawi tentang cara hidup dengan tenang, adil, dan kuat menghadapi tantangan.',
+    cover: '🏛️',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Meditations adalah kumpulan catatan pribadi Marcus Aurelius, kaisar Romawi, yang mencerminkan pemikiran Stoik tentang etika, kebijakan, dan cara menghadapi kesulitan.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Kendalikan yang dapat dikendalikan.</strong> Fokus pada pikiran dan tindakan Anda, bukan pada hal-hal di luar kendali.</li>
+        <li><strong>Hidup sesuai dengan alam.</strong> Terima apa yang terjadi dengan sabar dan bijak.</li>
+        <li><strong>Kebajikan adalah kebaikan tertinggi.</strong> Berjuanglah untuk berintegritas dalam setiap tindakan.</li>
+        <li><strong>Mati setiap hari.</strong> Setiap hari adalah kesempatan baru untuk mulai dari nol dan hidup dengan tujuan.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Ketenangan batin tidak datang dari menghindari masalah, tetapi dari menghadapinya dengan kebijakan dan kebajikan.</p>
+    `,
+  },
 ]
