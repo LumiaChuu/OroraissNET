@@ -49,9 +49,7 @@ export default function PalindromeChecker() {
         className={`result-box ${result ? '' : 'empty'}`}
         style={{ marginTop: '1rem', textAlign: 'center' }}
         dangerouslySetInnerHTML={{ __html: result }}
-      >
-        {result || ''}
-      </div>
+      />
     </div>
   )
 }

@@ -1,10 +1,12 @@
-export default function Card({ children, className }) {
+export function Card({ children, className }) {
   return (
     <article className={`card ${className || ''}`}>
       {children}
     </article>
   )
 }
+
+export default Card
 
 export function CardKind({ children }) {
   return <span className="card-kind">{children}</span>
