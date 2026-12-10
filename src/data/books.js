@@ -133,4 +133,130 @@ export const books = [
       <p>Peringatan tentang bahaya negara totaliterisme, kehilangan privasi, dan penguasaan atas kebenaran. Keberanian untuk berpikir kritis adalah perlindungan terbaik.</p>
     `,
   },
+  {
+    slug: 'deep-work',
+    title: 'Deep Work',
+    author: 'Cal Newport',
+    category: 'Produktivitas / Pengembangan Diri',
+    readTime: '5 menit baca',
+    excerpt: 'Kemampuan berkonsentrasi tanpa gangguan pada tugas yang sulit menjadi keterampilan paling berharga di era modern.',
+    cover: '🎯',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Cal Newport mendefinisikan <em>deep work</em> sebagai aktivitas profesional yang dilakukan dalam keadaan konsentrasi penuh yang mengganggu kognitif Anda, yang menciptakan nilai baru, meningkatkan keterampilan, dan sulit untuk direplikasi.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Deep work jarang terjadi secara tidak sengaja.</strong> Anda harus dengan sengaja merancang waktu dan lingkungan untuk fokus dalam waktu yang lama.</li>
+        <li><strong>Jaga kebiasaan berantakan (shallow work) terkendali.</strong> Email, pertemuan, dan notifikasi terus-menerus mematahkan alur pikir dan menyita waktu.</li>
+        <li><strong>Latih konsentrasi seperti otot.</strong> Fokus dalam waktu yang lama adalah keterampilan yang bisa dilatih dan ditingkatkan.</li>
+        <li><strong>Berhenti dari media sosial yang tidak produktif.</strong> Evaluasi apakah alat yang Anda gunakan benar-benar memberikan nilai atau justru mengganggu.</li>
+        <li><strong>Jadwalkan waktu luang.</strong> Merencanakan waktu istirahat justru membuat waktu kerja Anda lebih terstruktur dan maksimal.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Dalam dunia yang semakin terganggu, kemampuan untuk fokus mendalam menjadi keuntungan bersaing. Buat waktu untuk deep work, dan lindungi waktu itu dengan sengaja.</p>
+    `,
+  },
+  {
+    slug: 'the-7-habits',
+    title: 'The 7 Habits of Highly Effective People',
+    author: 'Stephen R. Covey',
+    category: 'Pengembangan Diri / Kepemimpinan',
+    readTime: '6 menit baca',
+    excerpt: 'Kebiasaan-kebiasaan dasar yang membedakan orang efektif dari yang tidak, berdasarkan prinsip-prinsip kebajikan.',
+    cover: '🌱',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Stephen Covey menjelaskan 7 kebiasaan yang dapat membantu seseorang mencapai efektivitas pribadi dan interpersonal, bergerang dari ketergantungan pada diri sendiri menuju kolaborasi dengan orang lain.</p>
+
+      <h2>7 Kebiasaan</h2>
+      <ul>
+        <li><strong>1. Aktif (Be Proactive).</strong> Tanggung jawab atas pilihan dan respons Anda terhadap apa pun yang terjadi.</li>
+        <li><strong>2. Mulai dengan tujuan di pikiran (Begin with the End in Mind).</strong> Tentukan visi hidup Anda sebelum mulai bertindak.</li>
+        <li><strong>3. Putulkan hal yang penting (Put First Things First).</strong> Prioritaskan tugas yang penting, tidak hanya yang mendesak.</li>
+        <li><strong>4. Pikirkan menang-bersama (Think Win-Win).</strong> Cari solusi yang menguntungkan semua pihak dalam interaksi.</li>
+        <li><strong>5. Pahami terlebih dahulu, kemudian dimengerti (Seek First to Understand, Then to Be Understood).</strong> Dengarkan dengan empati sebelum berbicara.</li>
+        <li><strong>6. Sinergikan (Synergize).</strong> Gabungkan kekuatan orang lain untuk hasil yang lebih besar dari individu.</li>
+        <li><strong>7. Menjaga kemampuan memacu diri (Sharpen the Saw).</strong> Perbarui diri secara fisik, sosial, mental, dan spiritual secara rutin.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Efektivitas tidak datang dari teknik cetak biru, tetapi dari perubahan kebiasaan yang berakar pada prinsip-prinsip kebajikan universal.</p>
+    `,
+  },
+  {
+    slug: 'ikigai',
+    title: 'Ikigai',
+    author: 'Héctor García & Francesc Miralles',
+    category: 'Filsafat / Gaya Hidup',
+    readTime: '4 menit baca',
+    excerpt: 'Konsep Jepang tentang alasan untuk bangun tidur setiap pagi, cocok untuk menemukan arti dan kegembiraan hidup.',
+    cover: '🇯🇵',
+    content: `
+      <h2>Inti Buku</h2>
+      <p><em>Ikigai</em> berasal dari kata Jepang <em>iki</em> (hidup) dan <em>gai</em> (nilai/alasan). Buku ini mengeksplorasi konsep pencarian alasan hidup, terinspirasi dari penduduk Okinawa yang dikenal memiliki usia panjang dan kualitas hidup tinggi.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Ikigai ada di titik temu</strong> antara apa yang Anda sukai, apa yang Anda kuasai, apa yang dibutuhkan dunia, dan apa yang dapat menghasilkan uang.</li>
+        <li><strong>Tetap aktif, jangan sepenuhnya berhenti bekerja.</strong> Keterlibatan berkelanjutan dengan kegiatan yang bermakna mendukung keuhan panjang.</li>
+        <li><strong>Hentikan segera ketika shibumi tercapai.</strong> Keindahan dalam kesederhanaan dan tidak berlebihan.</li>
+        <li><strong>Jaga hubungan sosial yang erat.</strong> Komunitas dan keluarga adalah pilar penting kebahagiaan.</li>
+        <li><strong>Hidup dengan seimbang.</strong> Makan sehat, gerakkan tubuh, dan jaga ketenangan pikiran.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Ketertiban hidup tidak harus besar atau luar biasa. Cukup temukan hal kecil yang membuatmu bangun setiap pagi dengan semangat.</p>
+    `,
+  },
+  {
+    slug: 'the-alchemist',
+    title: 'The Alchemist',
+    author: 'Paulo Coelho',
+    category: 'Fiksi / Inspirasi',
+    readTime: '4 menit baca',
+    excerpt: 'Cerita tentang seekor gembala muda yang menjelajah dunia untuk mencari harta karun, dan justru menemukan dirinya sendiri.',
+    cover: '🌄',
+    content: `
+      <h2>Inti Cerita</h2>
+      <p>Santiago, seekor gembala dari Andalusia, bermimpi tentang harta karun di piramida Mesir. Dalam perjalanannya, ia bertemu dengan berbagai orang yang mengajarinya tentang nasib, tanda-tanda, dan bahasa alam semesta.</p>
+
+      <h2>Tema Utama</h2>
+      <ul>
+        <li><strong>Ikuti legenda pribadi Anda.</strong> Setiap orang memiliki tujuan hidup yang harus direbut.</li>
+        <li><strong>Ketika Anda ingin sesuatu, seluruh alam semesta berkonspirasi untuk membantu Anda mencapai itu.</strong></li>
+        <li><strong>Harta karun sejati terkadang berada di dekat titik awal.</strong> Perjalanan lebih berharga dari tujuan akhir.</li>
+        <li><strong>Jangan takut gagal.</strong> Ketakutan terhadap penderitaan lebih buruk daripada penderitaan itu sendiri.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Perjalanan untuk mencari mimpi adalah perjalanan untuk mencari diri sendiri. Percayalah pada hati dan tanda-tanda di sepanjang jalan.</p>
+    `,
+  },
+  {
+    slug: 'think-and-grow-rich',
+    title: 'Think and Grow Rich',
+    author: 'Napoleon Hill',
+    category: 'Keuangan / Motivasi',
+    readTime: '5 menit baca',
+    excerpt: 'Klasik tentang kekuatan pikiran dalam mencapai kesuksesan finansial dan pribadi.',
+    cover: '💡',
+    content: `
+      <h2>Inti Buku</h2>
+      <p>Napoleon Hill menyelidiki ribuan orang kaya dan sukses, lalu merumuskan 13 prinsip yang dapat membantu siapa saja mencapai kekayaan melalui kekuatan pikiran dan keinginan yang membara.</p>
+
+      <h2>Poin-Poin Penting</h2>
+      <ul>
+        <li><strong>Keinginan adalah titik awal dari semua prestasi.</strong> Keinginan yang lemah menghasilkan hasil yang lemah.</li>
+        <li><strong>Percaya pada diri sendiri.</strong> Keyakinan yang kuat dapat mengubah gagasan menjadi kenyataan.</li>
+        <li><strong>Rencanakan secara konkret.</strong> Tentukan jumlah uang yang ingin Anda capai dan rencana untuk mendapatkannya.</li>
+        <li><strong>Ketekunan mengalahkan rintangan.</strong> Kebanyakan orang gagal karena menyerah terlalu awal.</li>
+        <li><strong>Pertemuan pikiran (Mastermind).</strong> Gabungkan pikiran dengan orang lain yang memiliki tujuan yang sama.</li>
+      </ul>
+
+      <h2>Kesimpulan</h2>
+      <p>Kekayaan dimulai dari dalam pikiran. Tentukan apa yang Anda inginkan, percaya bahwa Anda bisa mendapatkannya, dan bertindak dengan tekad yang tidak goyah.</p>
+    `,
+  },
 ]

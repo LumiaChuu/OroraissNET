@@ -44,4 +44,49 @@ export const tools = [
     icon: '🔁',
     offline: true,
   },
+  {
+    slug: 'random-number',
+    title: 'Generator Angka Acak',
+    category: 'Utilitas',
+    description:
+      'Hasilkan angka acak dalam rentang yang kamu tentukan.',
+    icon: '🎲',
+    offline: true,
+  },
+  {
+    slug: 'age-calculator',
+    title: 'Kalkulator Usia',
+    category: 'Utilitas',
+    description:
+      'Hitung usia kamu secara tepat berdasarkan tanggal lahir.',
+    icon: '🎂',
+    offline: true,
+  },
+  {
+    slug: 'case-converter',
+    title: 'Konverter Huruf',
+    category: 'Teks',
+    description:
+      'Ubah teks menjadi huruf besar, kecil, judul, atau format campuran.',
+    icon: '🔤',
+    offline: true,
+  },
+  {
+    slug: 'tip-calculator',
+    title: 'Kalkulator Tip',
+    category: 'Keuangan',
+    description:
+      'Hitung tip dan total tagihan berdasarkan persentase yang kamu pilih.',
+    icon: '💵',
+    offline: true,
+  },
+  {
+    slug: 'length-converter',
+    title: 'Konverter Panjang',
+    category: 'Konverter',
+    description:
+      'Ubah panjang antara meter, kilometer, sentimeter, mil, dan kaki.',
+    icon: '📏',
+    offline: true,
+  },
 ]

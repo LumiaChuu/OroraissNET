@@ -4,6 +4,11 @@ import TemperatureConverter from '@/components/TemperatureConverter'
 import WordCounter from '@/components/WordCounter'
 import PasswordGenerator from '@/components/PasswordGenerator'
 import PalindromeChecker from '@/components/PalindromeChecker'
+import RandomNumberGenerator from '@/components/RandomNumberGenerator'
+import AgeCalculator from '@/components/AgeCalculator'
+import CaseConverter from '@/components/CaseConverter'
+import TipCalculator from '@/components/TipCalculator'
+import LengthConverter from '@/components/LengthConverter'
 
 const TOOL_COMPONENTS = {
   calculator: Calculator,
@@ -11,6 +16,11 @@ const TOOL_COMPONENTS = {
   'word-counter': WordCounter,
   'password-generator': PasswordGenerator,
   palindrome: PalindromeChecker,
+  'random-number': RandomNumberGenerator,
+  'age-calculator': AgeCalculator,
+  'case-converter': CaseConverter,
+  'tip-calculator': TipCalculator,
+  'length-converter': LengthConverter,
 }
 
 export async function generateStaticParams() {
