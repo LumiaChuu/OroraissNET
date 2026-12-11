@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 // Theme toggle v2 — force rebuild
 
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState<'light' | 'dark'>('light')
+  const [theme, setTheme] = useState('light')
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
