@@ -8,12 +8,10 @@ export default function ThemeToggle() {
 
   useEffect(() => {
     setMounted(true)
-    const saved = localStorage.getItem('ororaiss-theme') as
-      | 'light'
-      | 'dark'
-      | null
+    const saved = localStorage.getItem('ororaiss-theme')
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
-    const initial = saved ?? (prefersDark ? 'dark' : 'light')
+    const initial =
+      saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light'
     setTheme(initial)
     if (initial === 'dark') {
       document.documentElement.classList.add('dark')
