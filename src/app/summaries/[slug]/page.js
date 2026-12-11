@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { books } from '@/data/books'
 
 export async function generateStaticParams() {
@@ -24,16 +25,16 @@ export default function SummaryPage({ params }) {
     return (
       <section className="section summary-shell">
         <p>Ringkasan tidak ditemukan.</p>
-        <a href="/summaries">Kembali ke daftar</a>
+        <Link href="/summaries">Kembali ke daftar</Link>
       </section>
     )
   }
 
   return (
     <section className="summary-shell">
-      <a href="/summaries" className="back-link">
+      <Link href="/summaries" className="back-link">
         ← Kembali ke daftar ringkasan
-      </a>
+      </Link>
       <div className="summary-card">
         <h1>{book.title}</h1>
         <div className="summary-meta">

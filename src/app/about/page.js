@@ -43,7 +43,7 @@ export default function About() {
 
           <h2>Kontak</h2>
           <p>
-            Masukan, saran, atau kolaborasi bisa dikirim ke:
+            Masukan, saran, atau kolaborasi bisa dikirim ke:{' '}
             <a href="mailto:hello@ororaiss.com">hello@ororaiss.com</a>.
           </p>
         </div>

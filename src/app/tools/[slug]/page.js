@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { tools } from '@/data/tools'
 import Calculator from '@/components/Calculator'
 import TemperatureConverter from '@/components/TemperatureConverter'
@@ -51,7 +52,7 @@ export default function ToolPage({ params }) {
           <div className="tool-card">
             <h1>Tool tidak ditemukan</h1>
             <p className="tool-desc">Tool yang kamu cari tidak tersedia.</p>
-            <a href="/tools">Kembali ke daftar tools</a>
+            <Link href="/tools">Kembali ke daftar tools</Link>
           </div>
         </div>
       </section>
@@ -61,9 +62,9 @@ export default function ToolPage({ params }) {
   return (
     <section className="tool-shell">
       <div className="tool-main">
-        <a href="/tools" className="back-link">
+        <Link href="/tools" className="back-link">
           ← Kembali ke daftar tools
-        </a>
+        </Link>
         <div className="tool-card">
           <h1>{tool.icon} {tool.title}</h1>
           <p className="tool-desc">{tool.description}</p>
@@ -81,9 +82,9 @@ export default function ToolPage({ params }) {
             <li>Kategori: {tool.category}</li>
             <li>Mode: {tool.offline ? 'Offline (client-side)' : 'Online'}</li>
           </ul>
-          <a href="/" className="btn btn-primary" style={{ width: '100%', textAlign: 'center', fontSize: '0.9rem' }}>
+          <Link href="/" className="btn btn-primary" style={{ width: '100%', justifyContent: 'center', fontSize: '0.9rem' }}>
             Beranda
-          </a>
+          </Link>
         </div>
       </div>
     </section>

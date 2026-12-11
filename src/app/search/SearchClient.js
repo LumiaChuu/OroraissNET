@@ -40,6 +40,7 @@ export default function SearchClient() {
           style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem' }}
         >
           <input
+            key={query}
             name="q"
             type="text"
             placeholder="Cari buku atau tools..."
@@ -91,7 +92,7 @@ export default function SearchClient() {
                 </article>
               ))}
               {filteredBooks.length === 0 && (
-                <p style={{ color: 'var(--muted)', textAlign: 'center' }}>
+                <p style={{ color: 'var(--muted)', textAlign: 'center', gridColumn: '1 / -1' }}>
                   Tidak ada buku yang cocok.
                 </p>
               )}
@@ -123,7 +124,7 @@ export default function SearchClient() {
                 </article>
               ))}
               {filteredTools.length === 0 && (
-                <p style={{ color: 'var(--muted)', textAlign: 'center' }}>
+                <p style={{ color: 'var(--muted)', textAlign: 'center', gridColumn: '1 / -1' }}>
                   Tidak ada tool yang cocok.
                 </p>
               )}

@@ -41,7 +41,7 @@ export default function Calculator() {
         {current}
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '0.6rem', marginTop: '1rem' }}>
-        <button className="btn" data-action="clear" style={{ background: '#fee2e2', color: 'var(--danger)' }} onClick={() => handlePress('clear')}>C</button>
+        <button className="btn" data-action="clear" style={{ background: 'color-mix(in srgb, var(--danger) 14%, transparent)', color: 'var(--danger)' }} onClick={() => handlePress('clear')}>C</button>
         <button className="btn" data-action="delete" onClick={() => handlePress('delete')}>⌫</button>
         <button className="btn" data-action="/" onClick={() => handlePress('/')}>÷</button>
         <button className="btn" data-action="*" onClick={() => handlePress('*')}>×</button>

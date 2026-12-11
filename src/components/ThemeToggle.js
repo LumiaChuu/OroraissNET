@@ -1,24 +1,17 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-// Theme toggle v2 — force rebuild
 
 export default function ThemeToggle() {
   const [theme, setTheme] = useState('light')
-  const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
-    setMounted(true)
-    const saved = localStorage.getItem('ororaiss-theme')
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
-    const initial =
-      saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light'
+    // Kelas 'dark' sudah dipasang script di layout sebelum paint;
+    // ini hanya menyelaraskan label tombol dengan tema aktif.
+    const initial = document.documentElement.classList.contains('dark')
+      ? 'dark'
+      : 'light'
     setTheme(initial)
-    if (initial === 'dark') {
-      document.documentElement.classList.add('dark')
-    } else {
-      document.documentElement.classList.remove('dark')
-    }
   }, [])
 
   function toggle() {
@@ -32,16 +25,16 @@ export default function ThemeToggle() {
     }
   }
 
-  if (!mounted) return null
-
   return (
     <button
-      className="btn btn-outline"
-      style={{ padding: '0.5rem 0.9rem', fontSize: '0.9rem', minWidth: 'auto' }}
+      className="btn btn-outline theme-toggle"
       onClick={toggle}
       aria-label="Ubah tema"
+      aria-pressed={theme === 'dark'}
+      title={theme === 'dark' ? 'Beralih ke tema terang' : 'Beralih ke tema gelap'}
     >
-      {theme === 'dark' ? '☀️ Terang' : '🌙 Gelap'}
+      <span aria-hidden="true">{theme === 'dark' ? '☀️' : '🌙'}</span>
+      <span className="theme-toggle-label">{theme === 'dark' ? 'Terang' : 'Gelap'}</span>
     </button>
   )
 }

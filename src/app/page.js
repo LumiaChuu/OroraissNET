@@ -47,7 +47,7 @@ export default function Home() {
         </p>
       </section>
 
-      <section className="section" style={{ background: '#fff' }}>
+      <section className="section section-alt">
         <div className="section-header">
           <h2>Tools Random</h2>
           <p>

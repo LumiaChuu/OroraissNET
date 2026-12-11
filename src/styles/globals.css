@@ -13,6 +13,9 @@
   --success: #16a34a;
   --danger: #dc2626;
   --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.06), 0 8px 10px -6px rgba(0, 0, 0, 0.03);
+  --subtle: #fafafa;
+  --result-bg: #f3f4f6;
+  --input-bg: #ffffff;
   --radius: 14px;
   --max-width: 1024px;
   --nav-height: 72px;
@@ -24,43 +27,15 @@ html.dark {
   --muted: #9ca3af;
   --card: #1a1c24;
   --border: #2d303a;
+  --subtle: #16181f;
+  --result-bg: #16181f;
+  --input-bg: #16181f;
   --primary: #8b5cf6;
   --primary-hover: #7c3aed;
   --accent: #22d3ee;
   --success: #34d399;
   --danger: #f87171;
   --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.4), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
-}
-
-html.dark .card,
-html.dark .tool-card,
-html.dark .summary-card,
-html.dark footer {
-  background: var(--card);
-  border-color: var(--border);
-}
-
-html.dark .tool-body {
-  background: #16181f;
-  border-color: var(--border);
-}
-
-html.dark input,
-html.dark select,
-html.dark textarea {
-  background: #16181f;
-  border-color: var(--border);
-  color: var(--fg);
-}
-
-html.dark .result-box {
-  background: #16181f;
-  border-color: var(--border);
-  color: var(--fg);
-}
-
-html.dark .hero {
-  background: var(--bg);
 }
 
 html.dark .nav-links a:hover {
@@ -150,6 +125,21 @@ html.dark .nav {
   color: var(--accent);
 }
 
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-left: auto;
+  min-width: 0;
+}
+
+.theme-toggle {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .nav-links {
   display: flex;
   gap: 1.75rem;
@@ -169,11 +159,23 @@ html.dark .nav {
 
 .nav-toggle {
   display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
   background: none;
   border: none;
   color: var(--fg);
   font-size: 1.5rem;
+  line-height: 1;
   cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 /* ---------- Hero ---------- */
@@ -210,6 +212,8 @@ html.dark .nav {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
+  background: var(--card);
+  color: var(--fg);
   padding: 0.75rem 1.5rem;
   border-radius: var(--radius);
   border: 1px solid transparent;
@@ -239,7 +243,7 @@ html.dark .nav {
 }
 
 .btn-outline {
-  background: #fff;
+  background: var(--card);
   color: var(--fg);
   border-color: var(--border);
 }
@@ -256,6 +260,10 @@ html.dark .nav {
 /* ---------- Section ---------- */
 .section {
   padding: 3rem 1.5rem;
+}
+
+.section-alt {
+  background: var(--subtle);
 }
 
 .section-header {
@@ -278,7 +286,7 @@ html.dark .nav {
 /* ---------- Cards grid ---------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
   gap: 1.5rem;
   max-width: var(--max-width);
   margin: 0 auto;
@@ -315,6 +323,7 @@ html.dark .nav {
   font-weight: 800;
   margin-bottom: 0.35rem;
   letter-spacing: -0.01em;
+  overflow-wrap: break-word;
 }
 
 .card p {
@@ -337,7 +346,7 @@ html.dark .nav {
 .tool-shell {
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 0 1.5rem 4rem;
+  padding: 2rem 1.5rem 4rem;
   display: grid;
   grid-template-columns: 1fr 340px;
   gap: 2rem;
@@ -365,22 +374,26 @@ html.dark .nav {
 }
 
 .tool-main .tool-body {
-  background: #fafafa;
+  background: var(--subtle);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.5rem;
 }
 
-.tool-sidebar .tool-card {
+.tool-sidebar {
   position: sticky;
-  top: 110px;
+  top: calc(var(--nav-height) + 1.5rem);
 }
 
 /* ---------- Summary detail ---------- */
 .summary-shell {
   max-width: 720px;
   margin: 0 auto;
-  padding: 0 1.5rem 4rem;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.section.summary-shell {
+  padding-top: 2.5rem;
 }
 
 .summary-card {
@@ -470,7 +483,7 @@ textarea {
   border: 1px solid var(--border);
   border-radius: 10px;
   font-size: 0.95rem;
-  background: #fff;
+  background: var(--input-bg);
   color: var(--fg);
 }
 
@@ -491,7 +504,7 @@ textarea {
   margin-top: 1rem;
   padding: 1rem 1.25rem;
   border-radius: 10px;
-  background: #f3f4f6;
+  background: var(--result-bg);
   border: 1px solid var(--border);
   min-height: 48px;
   font-size: 0.95rem;
@@ -513,7 +526,7 @@ textarea {
 footer {
   margin-top: auto;
   border-top: 1px solid var(--border);
-  background: #fff;
+  background: var(--card);
   padding: 2rem 1.5rem;
 }
 
@@ -535,9 +548,12 @@ footer {
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .nav-toggle {
-    display: block;
+    display: inline-flex;
+  }
+  .nav-right {
+    gap: 0.75rem;
   }
   .nav-links {
     display: none;
@@ -545,23 +561,73 @@ footer {
     left: 0;
     right: 0;
     top: var(--nav-height);
-    background: #fff;
+    background: var(--card);
     border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
     flex-direction: column;
-    padding: 1rem 1.5rem;
-    gap: 1rem;
+    align-items: stretch;
+    padding: 0.75rem 1.5rem 1rem;
+    gap: 0.25rem;
   }
   .nav-links.open {
     display: flex;
   }
-  html.dark .nav-links {
-    background: var(--card);
+  .nav-links li {
+    width: 100%;
   }
+  .nav-links a {
+    display: block;
+    padding: 0.7rem 0.25rem;
+  }
+}
+
+@media (max-width: 768px) {
   .tool-shell {
     grid-template-columns: 1fr;
+  }
+  .tool-sidebar {
+    position: static;
   }
   .hero-actions {
     flex-direction: column;
     align-items: center;
+  }
+  .hero-actions .btn {
+    width: min(100%, 320px);
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 2.5rem 1rem;
+  }
+  .summary-shell,
+  .tool-shell {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .summary-card,
+  .tool-main .tool-card {
+    padding: 1.25rem;
+  }
+  .tool-main .tool-body {
+    padding: 1rem;
+  }
+  .theme-toggle {
+    padding: 0.5rem 0.65rem;
+  }
+  .theme-toggle-label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn:hover,
+  .card:hover {
+    transform: none;
   }
 }
