@@ -124,6 +124,10 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
+html.dark .nav {
+  background: rgba(15, 17, 23, 0.8);
+}
+
 .nav-inner {
   max-width: var(--max-width);
   margin: 0 auto;
@@ -549,6 +553,9 @@ footer {
   }
   .nav-links.open {
     display: flex;
+  }
+  html.dark .nav-links {
+    background: var(--card);
   }
   .tool-shell {
     grid-template-columns: 1fr;
